@@ -1,0 +1,39 @@
+/* Team Knowledge Vault plugin styles. */
+
+/* Status bar tones (06 §2). */
+.tkv-status.tkv-tone-amber { color: var(--text-warning); }
+.tkv-status.tkv-tone-muted-amber { color: var(--text-warning); opacity: 0.75; }
+.tkv-status.tkv-tone-blue-amber { color: var(--text-accent); }
+.tkv-status.tkv-tone-muted { color: var(--text-muted); }
+.tkv-status.tkv-tone-red { color: var(--text-error); font-weight: var(--font-semibold); }
+.tkv-status.tkv-tone-syncing { color: var(--text-muted); animation: tkv-pulse 1.2s ease-in-out infinite; }
+@keyframes tkv-pulse { 50% { opacity: 0.45; } }
+
+.tkv-banner { padding: 8px 12px; border-radius: var(--radius-s); margin-bottom: 8px; }
+.tkv-banner-warn { background: rgba(var(--color-yellow-rgb), 0.15); }
+.tkv-banner-error { background: rgba(var(--color-red-rgb), 0.15); }
+.tkv-muted { color: var(--text-muted); font-size: var(--font-ui-smaller); }
+
+/* Diagnostics (06 §5.2). */
+.tkv-diag-pass .setting-item-name { color: var(--text-success); }
+.tkv-diag-warn .setting-item-name { color: var(--text-warning); }
+.tkv-diag-fail .setting-item-name { color: var(--text-error); }
+
+/* Conflict modal (06 §4.2). */
+.tkv-conflict-modal { width: min(1200px, 95vw); height: min(900px, 92vh); }
+.tkv-conflict-layout { display: flex; gap: 12px; height: calc(100% - 64px); min-height: 0; }
+.tkv-conflict-sidebar { width: 260px; flex: none; overflow-y: auto; border-right: 1px solid var(--background-modifier-border); }
+.tkv-conflict-item { padding: 6px 8px; cursor: pointer; border-radius: var(--radius-s); }
+.tkv-conflict-item.is-selected { background: var(--background-modifier-active-hover); }
+.tkv-conflict-path { font-family: var(--font-monospace); font-size: var(--font-ui-smaller); word-break: break-all; }
+.tkv-conflict-meta { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 2px; }
+.tkv-badge { font-size: var(--font-ui-smaller); padding: 0 6px; border-radius: var(--radius-s); background: var(--background-secondary-alt); }
+.tkv-badge-ok { color: var(--text-success); }
+.tkv-badge-pending { color: var(--text-warning); }
+.tkv-conflict-main { flex: 1; overflow-y: auto; min-width: 0; }
+.tkv-conflict-label { font-weight: var(--font-semibold); margin: 8px 0 4px; }
+.tkv-conflict-pair, .tkv-conflict-result { border: 1px solid var(--background-modifier-border); max-height: 320px; overflow: auto; }
+.tkv-conflict-gate { color: var(--text-error); min-height: 1.2em; }
+.tkv-conflict-binary { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.tkv-conflict-img { max-width: 100%; max-height: 300px; }
+.tkv-conflict-footer { display: flex; align-items: center; justify-content: space-between; border-top: 1px solid var(--background-modifier-border); }

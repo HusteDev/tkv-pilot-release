@@ -1,0 +1,9 @@
+{
+  "id": "team-knowledge-vault",
+  "name": "Team Knowledge Vault",
+  "version": "0.1.0",
+  "minAppVersion": "1.6.0",
+  "description": "Shared Git-synced team vault with manual Confluence and DOCX publishing.",
+  "author": "Team Tooling",
+  "isDesktopOnly": true
+}
